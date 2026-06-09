@@ -21,5 +21,5 @@ The chatbot is built using Python and responds to user queries based on predefin
 To understand the fundamentals of Natural Language Processing (NLP), conversation flow, and chatbot development using rule-based techniques.
 
 ### Developed by:
-Sanjana R
+Deetchana R
 CodSoft AI Internship - Task 1
